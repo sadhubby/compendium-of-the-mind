@@ -1,29 +1,26 @@
 ---
 title: calendar
-publish: false
+publish: true
 ---
 
 %%
-HOW TO FINISH THIS PAGE (this comment block is never shown on the site)
+Embed uses ONLY the separate public calendar (…@group.calendar.google.com).
+Don't add your personal Gmail calendar here: on a public site it would show your events and your email address.
 
-1. In Google Calendar: Settings → your public calendar → Integrate calendar.
-2. Copy the "Calendar ID" (looks like abc123...@group.calendar.google.com).
-3. Paste it in BOTH places marked YOUR_CALENDAR_ID below.
-   - In the embed link: use the ID as-is.
-   - In the subscribe link: use the ID as-is too (Google accepts the @).
-4. Replace YOUR_TIMEZONE with your time zone, e.g. Asia/Manila or America/New_York.
-5. Optional: add &mode=AGENDA after the timezone for a list view (better on phones).
-6. Change `publish: false` to `publish: true` at the top.
-7. On the homepage (index.md), uncomment the calendar line in the Sections list.
+To publish:
+1. Make sure that calendar is public: Google Calendar → Settings → the calendar → Access permissions → "Make available to public".
+2. Change `publish: false` to `publish: true` at the top.
+3. On the homepage (index.md), uncomment the calendar line in the Sections list.
 
+Optional: add &mode=AGENDA to the embed link for a list view (reads better on phones).
 Never paste the "Secret address in iCal format" anywhere on this site.
 %%
 
-What I'm up to and when.
+# Check my calendar if I am busy or not.
 
-<!-- Google Calendar embed: replace YOUR_CALENDAR_ID and YOUR_TIMEZONE -->
-<iframe src="https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_ID&ctz=YOUR_TIMEZONE"
+If you would like to do something with me, simply invite me with my email `evanm.deguzman@gmail.com` on a specific date and time. Assume free time on those without time blocks.
+
+<iframe src="https://calendar.google.com/calendar/embed?src=62e68aea6743a7b372cf48a6552f7693e584c517a16e9dcdf0ba2b5373894056%40group.calendar.google.com&ctz=Asia%2FManila&wkst=1&showPrint=0&title=Evan's%20Calendar&color=%23ff87c9"
   style="border:0; width:100%; height:600px" frameborder="0" scrolling="no"></iframe>
 
-<!-- Public iCal link so visitors can subscribe: replace YOUR_CALENDAR_ID -->
-[Subscribe in your calendar app](https://calendar.google.com/calendar/ical/YOUR_CALENDAR_ID/public/basic.ics)
+[Subscribe in your calendar app](https://calendar.google.com/calendar/ical/62e68aea6743a7b372cf48a6552f7693e584c517a16e9dcdf0ba2b5373894056%40group.calendar.google.com/public/basic.ics)
