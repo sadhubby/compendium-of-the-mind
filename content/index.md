@@ -16,7 +16,7 @@ Hello everyone! This is sadhubby aka Evan! Welcome to the **Compendium of the Mi
 - [[notes/index|notes]]: study notes on computer science and systems
 - [[folio/index|folio]]: personal collections: gym, food, MTG, routines
 - [[stories/index|stories]]: original fiction and fanfiction
-%% uncomment once calendar.md is published: - [[calendar]]: what I'm up to and when %%
+- [[calendar]]: what I'm up to and when
 
 Some questions must be answered as to the creation of this.
 
