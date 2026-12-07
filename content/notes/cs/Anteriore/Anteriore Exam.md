@@ -1,6 +1,6 @@
 ---
 title: Anteriore Exam
-draft: false
+publish: true
 tags:
   -
 ---

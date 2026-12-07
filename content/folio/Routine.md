@@ -1,6 +1,6 @@
 ---
 title: Routine
-draft: false
+publish: true
 tags:
   -
 ---

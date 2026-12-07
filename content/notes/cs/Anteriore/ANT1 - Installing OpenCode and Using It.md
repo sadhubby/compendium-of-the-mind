@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 
 
 I have installed opencode, an opensource AI agent that company is asking me to install beforehand. Now there are somethings that must be done to make sure it can be used properly.

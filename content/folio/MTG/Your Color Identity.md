@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 There are 5 colors in magic: White, Blue, Black, Red, Green or **WUBRG**
 
 

@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 To install opencode, there are commands available in their site. 
 
 I would suggest this command as this is one that is available in any operating system

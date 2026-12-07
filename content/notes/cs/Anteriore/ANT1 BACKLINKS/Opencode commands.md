@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 To use opencode, open a terminal and type "opencode" and the CLi will pop up.
 
 To open opencode commands, use ctrl + p

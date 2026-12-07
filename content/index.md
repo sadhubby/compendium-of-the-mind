@@ -1,8 +1,6 @@
 ---
 title: The Compendium of the Mind
-draft: false
-tags:
-  -
+publish: true
 ---
 
 %% 
@@ -13,6 +11,12 @@ See the [documentation](https://quartz.jzhao.xyz) for how to get started.
 ![[ezgif-61bf798c64a9228d.gif]]
  
 Hello everyone! This is sadhubby aka Evan! Welcome to the **Compendium of the Mind**
+
+## Sections
+- [[notes/index|notes]]: study notes on computer science and systems
+- [[folio/index|folio]]: personal collections: gym, food, MTG, routines
+- [[stories/index|stories]]: original fiction and fanfiction
+%% uncomment once calendar.md is published: - [[calendar]]: what I'm up to and when %%
 
 Some questions must be answered as to the creation of this.
 

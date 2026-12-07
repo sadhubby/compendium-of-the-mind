@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 IaC there is a server somewhere in the world, it renders for us and this is what I see
 
 

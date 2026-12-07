@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 Ability to provide and support computing infrastructure using code instead of manual processes and settings.
 
 Infrastructure components like OS, DB, Storage is time-consuming to setup and is prone to error. Infrastructure as code allows developers to define infrastructure's desired state without doing all that steps. Essentially automation of infrastructure management. 

@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 
 Hello everyone, here is my quick guide to create your own home server with the use of Tailscale and Podman.
 

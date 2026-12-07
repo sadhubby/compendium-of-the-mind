@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 
 This is a quick guide on how exactly to play Magic: The Gathering. I plan to explain the **basic rules,** **phases**, and **the cards** as much as I can. 
 
