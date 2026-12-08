@@ -4,7 +4,8 @@ date: 2026-12-08
 chapter: 1
 tags:
   - stories
-  - Harry x Draecaena
+  - Dracaena x Harry
+  - fanfic
 publish: true
 ---
 
