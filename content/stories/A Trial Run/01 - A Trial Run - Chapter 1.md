@@ -49,7 +49,7 @@ Dracaena stopped right in front of the door and spun to look at Harry. Oh how bi
 
 "Usually I'd spurn you away but since I am in a delightful mood, please, come in.", said Dracaena
 
-"Thank you Dracaeana.", Bill replied as he takes off his shoes and kneels down to help Victorie take off hers.
+"Thank you Dracaena.", Bill replied as he takes off his shoes and kneels down to help Victorie take off hers.
 
 "Hi Harry!" the couple greeted as they went in the apartment. 
 
