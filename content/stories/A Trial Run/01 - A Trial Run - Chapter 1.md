@@ -117,7 +117,7 @@ Dracaena, with a pout, turned away. "Don't, Potter!"
 
 "Huh?"
 
-"A trial run, Dracy. For when its our turn to be parents!". The Potter boy has always been quick with his words. But those words, a trial run for when, not if, they will be parents.. it lit up sparks in the Malfoy girl's heart. A simple sentence made heir to the Malfoy name think so suddenly...
+"A trial run, Dracy. For when its our turn to be parents!". The Potter boy has always been quick with his words. But those words, a trial run for when, not if, they will be parents.. it lit up sparks in the Malfoy girl's heart. A simple sentence made the heir to the Malfoy name think so suddenly...
 
 Harry Malfoy.. no, it does not sound natural.
 Harry Malfoy-Potter.. still not it really.
