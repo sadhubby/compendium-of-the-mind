@@ -1,6 +1,8 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 import { chapterSort } from "./quartz/components/Story"
+import Bookshelf from "./quartz/components/Bookshelf"
+import { FolderContent } from "./quartz/components"
 
 /**
  * Quartz 4 Configuration
@@ -18,7 +20,8 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "sadhubby.github.io/compendium-of-the-mind",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    // *.base: Obsidian Bases views (e.g. the bookshelf), Obsidian-only, not site pages
+    ignorePatterns: ["private", "templates", ".obsidian", "**/*.base"],
     defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",
@@ -90,8 +93,14 @@ const config: QuartzConfig = {
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
       Plugin.ContentPage(),
-      // Stories: list chapters in chapter order on a story's page
-      Plugin.FolderPage({ sort: chapterSort({ defaultDateType: "created" }) }),
+      // Stories: list chapters in chapter order on a story's page.
+      // folio/Books: a grid of book covers instead of the list (see Bookshelf.tsx).
+      Plugin.FolderPage({
+        sort: chapterSort({ defaultDateType: "created" }),
+        pageBody: Bookshelf({
+          folderContent: FolderContent({ sort: chapterSort({ defaultDateType: "created" }) }),
+        }),
+      }),
       Plugin.TagPage(),
       Plugin.ContentIndex({
         enableSiteMap: true,

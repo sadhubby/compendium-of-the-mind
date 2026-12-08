@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.inFolder("content/folio/Books")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Book
+  author:
+    displayName: Author
+  year:
+    displayName: Year
+  pages:
+    displayName: Pages
+  personalRating:
+    displayName: My rating
+views:
+  - type: cards
+    name: Shelf
+    image: note.image
+    order: []
+  - type: table
+    name: List
+    order:
+      - file.name
+      - author
+      - year
+      - pages
+      - personalRating
