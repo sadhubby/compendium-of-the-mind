@@ -10,23 +10,29 @@ const onStories = (component: QuartzComponent) =>
 const offStories = (component: QuartzComponent) =>
   Component.ConditionalRender({ component, condition: (p) => !isStoryPage(p.fileData.slug) })
 
-// Sidebar feed: "Recent Posts" normally, "Latest Chapters" while reading stories
+// Sidebar feed: "Recent Posts" normally, "Latest Chapters" while reading stories.
+// Desktop only: on phones the left sidebar becomes the top bar, and a list there
+// makes the header huge and pushes the page wider than the screen.
 const recentFeed = () => [
   offStories(
-    Component.RecentNotes({
-      title: "Recent Posts",
-      limit: 5,
-      filter: (f) => f.slug!.startsWith("posts/") && f.slug !== "posts/index",
-      linkToMore: "posts/" as SimpleSlug,
-    }),
+    Component.DesktopOnly(
+      Component.RecentNotes({
+        title: "Recent Posts",
+        limit: 5,
+        filter: (f) => f.slug!.startsWith("posts/") && f.slug !== "posts/index",
+        linkToMore: "posts/" as SimpleSlug,
+      }),
+    ),
   ),
   onStories(
-    Component.RecentNotes({
-      title: "Latest Chapters",
-      limit: 5,
-      filter: (f) => f.slug!.startsWith("stories/") && !f.slug!.endsWith("index"),
-      linkToMore: "stories/" as SimpleSlug,
-    }),
+    Component.DesktopOnly(
+      Component.RecentNotes({
+        title: "Latest Chapters",
+        limit: 5,
+        filter: (f) => f.slug!.startsWith("stories/") && !f.slug!.endsWith("index"),
+        linkToMore: "stories/" as SimpleSlug,
+      }),
+    ),
   ),
 ]
 

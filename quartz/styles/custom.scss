@@ -1,3 +1,30 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Phones: keep the top bar (menu, site title, search, theme, reader mode) on one
+// short row that fits the screen, so the story starts near the top.
+@media all and ($mobile) {
+  .page > #quartz-body .sidebar.left {
+    padding-top: 1rem;
+    gap: 0.5rem;
+
+    .page-title {
+      font-size: 1.25rem;
+      line-height: 1.2;
+    }
+
+    // search as an icon button: drop the "Search" label
+    .search {
+      min-width: 0;
+      flex-grow: 0;
+      & > .search-button {
+        padding: 0 0.5rem;
+        & > p {
+          display: none;
+        }
+      }
+    }
+  }
+}

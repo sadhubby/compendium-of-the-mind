@@ -9,7 +9,7 @@ tags:
 publish: true
 ---
 
-It was a quiet Autumn afternoon in the Muggle world. There have been quiet a few of those worth enjoying since the Dark Lord's passing. Some of those enojoying the season to its fullest
+It was a quiet Autumn afternoon in the Muggle world. There have been quiet a few of those worth enjoying since the Dark Lord's passing. Some of those enjoying the season to its fullest
 are those who done in the Dark Lord, Harry Potter and Dracaena Malfoy. Harry and Dracaena, now collegiate students in the same university in the Wizarding World, have been together ever since...
 well, whenever Dracaena chooses it to be. Harry and Dracaena decided to continue their last year together in Hogwarts and though they were already exempted from any academic activities, they
 continued their lives as if a report was due or a potion was to be combusted. Not having been satisfied enough with the apparent normality and... appropriate teenage clinginess with each other,
