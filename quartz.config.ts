@@ -2,7 +2,8 @@ import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 import { chapterSort } from "./quartz/components/Story"
 import Bookshelf from "./quartz/components/Bookshelf"
-import { FolderContent } from "./quartz/components"
+import HomeBody from "./quartz/components/HomeBody"
+import { Content, FolderContent, RecentNotes } from "./quartz/components"
 
 /**
  * Quartz 4 Configuration
@@ -42,16 +43,15 @@ const config: QuartzConfig = {
           tertiary: "#907aa9",
           highlight: "rgba(215, 130, 126, 0.15)",
           textHighlight: "#fff23688",
- // light: "#faf8f8",
- //          lightgray: "#e5e5e5",
- //          gray: "#b8b8b8",
- //          darkgray: "#4e4e4e",
- //          dark: "#2b2b2b",
- //          secondary: "#284b63",
- //          tertiary: "#84a59d",
- //          highlight: "rgba(143, 159, 169, 0.15)",
- //          textHighlight: "#fff23688",
-
+          // light: "#faf8f8",
+          //          lightgray: "#e5e5e5",
+          //          gray: "#b8b8b8",
+          //          darkgray: "#4e4e4e",
+          //          dark: "#2b2b2b",
+          //          secondary: "#284b63",
+          //          tertiary: "#84a59d",
+          //          highlight: "rgba(143, 159, 169, 0.15)",
+          //          textHighlight: "#fff23688",
         },
         darkMode: {
           light: "#191724",
@@ -92,7 +92,22 @@ const config: QuartzConfig = {
     emitters: [
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
-      Plugin.ContentPage(),
+      // Home page: a "Recent Updates" list where index.md has
+      // <div id="recent-updates"></div> (see HomeBody.tsx)
+      Plugin.ContentPage({
+        pageBody: HomeBody({
+          content: Content(),
+          recent: RecentNotes({
+            title: "Recent Updates",
+            limit: 3,
+            showTags: false,
+            // only pages with a `date:` (the templates add one); pages without
+            // one get the checkout time on CI and would all look brand new
+            filter: (f) =>
+              !f.slug!.endsWith("index") && f.slug !== "calendar" && !!f.frontmatter?.created,
+          }),
+        }),
+      }),
       // Stories: list chapters in chapter order on a story's page.
       // folio/Books: a grid of book covers instead of the list (see Bookshelf.tsx).
       Plugin.FolderPage({

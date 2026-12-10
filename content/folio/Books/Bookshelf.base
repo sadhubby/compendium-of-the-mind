@@ -16,8 +16,8 @@ properties:
 views:
   - type: cards
     name: Shelf
-    image: note.image
     order: []
+    image: note.image
   - type: table
     name: List
     order:

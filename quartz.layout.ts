@@ -3,6 +3,7 @@ import * as Component from "./quartz/components"
 import { SimpleSlug } from "./quartz/util/path"
 import { isStoryPage } from "./quartz/components/Story"
 import { QuartzComponent } from "./quartz/components/types"
+import { QuartzPluginData } from "./quartz/plugins/vfile"
 
 // Show a component only on story pages, or only off them
 const onStories = (component: QuartzComponent) =>
@@ -13,17 +14,21 @@ const offStories = (component: QuartzComponent) =>
 // Sidebar feed: "Recent Posts" normally, "Latest Chapters" while reading stories.
 // Desktop only: on phones the left sidebar becomes the top bar, and a list there
 // makes the header huge and pushes the page wider than the screen.
+const isPost = (f: QuartzPluginData) => f.slug!.startsWith("posts/") && f.slug !== "posts/index"
+
 const recentFeed = () => [
-  offStories(
-    Component.DesktopOnly(
+  // hidden until the first post is published, so it isn't an empty heading
+  Component.ConditionalRender({
+    condition: (p) => !isStoryPage(p.fileData.slug) && p.allFiles.some(isPost),
+    component: Component.DesktopOnly(
       Component.RecentNotes({
         title: "Recent Posts",
         limit: 5,
-        filter: (f) => f.slug!.startsWith("posts/") && f.slug !== "posts/index",
+        filter: isPost,
         linkToMore: "posts/" as SimpleSlug,
       }),
     ),
-  ),
+  }),
   onStories(
     Component.DesktopOnly(
       Component.RecentNotes({
@@ -57,7 +62,15 @@ export const defaultContentPageLayout: PageLayout = {
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ArticleTitle(),
-    Component.ContentMeta(),
+    // date + reading time; the home page shows the date only
+    Component.ConditionalRender({
+      component: Component.ContentMeta(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.ContentMeta({ showReadingTime: false }),
+      condition: (page) => page.fileData.slug === "index",
+    }),
     Component.TagList(),
     Component.StoryInfo(),
   ],

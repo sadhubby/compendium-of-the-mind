@@ -7,10 +7,17 @@ publish: true
 This is a blank Quartz installation.
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
  %%
- 
+
 ![[ezgif-61bf798c64a9228d.gif]]
- 
-Hello everyone! This is sadhubby aka Evan! Welcome to the **Compendium of the Mind**
+
+---
+
+<div id="recent-updates"></div>
+
+---
+# Introduction 
+
+Hello everyone! This is sadhubby aka Evan! Welcome to the **Compendium of the Mind**. I understand you will have some questions about this, all will be answered later. Now, should you know your way around this, or are starting to get the hang of it, here are the different sections of it.
 
 ## Sections
 - [[notes/index|notes]]: study notes on computer science and systems
@@ -18,7 +25,7 @@ Hello everyone! This is sadhubby aka Evan! Welcome to the **Compendium of the Mi
 - [[stories/index|stories]]: original fiction and fanfiction
 - [[calendar]]: what I'm up to and when
 
-Some questions must be answered as to the creation of this.
+Now, let us answer some questions. 
 
 # What is the Compendium of the Mind
 
